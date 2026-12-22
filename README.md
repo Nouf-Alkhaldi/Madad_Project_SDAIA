@@ -138,9 +138,9 @@ The PySpark and Delta Lake versions are pinned in the notebook environment confi
 2. Select a CPU runtime.
 3. Execute both Environment Setup cells in order.
 4. Wait for the Setup OK confirmation.
-5. Execute Phase 1 — Batch Data Ingestion (Day 1).
-6. Execute Phase 2 — Data Quality and Transformation (Day 2).
-7. Execute Phase 3 — Streaming and Reconciliation (Day 3).
+5. Execute Phase 1 — Batch Data Ingestion.
+6. Execute Phase 2 — Data Quality and Transformation.
+7. Execute Phase 3 — Streaming and Reconciliation.
 8. Execute the final Technical Self-Check.
 
 Internet access is required during the initial setup to download dependencies.
