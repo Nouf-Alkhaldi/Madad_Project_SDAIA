@@ -309,7 +309,7 @@ Madad_Project_SDAIA/
 This project was developed as part of the Madad Modern Data Engineering workshop using the provided starter notebook and synthetic datasets.
 
 Reference: [Madad Modern Data Engineering Workshop](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs)
-
+SDAIA: https://github.com/SDAIAAcademy 
 ---
 
 **Developed by Nouf Hamad Alkhaldi**
